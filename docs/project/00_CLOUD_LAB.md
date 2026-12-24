@@ -20,4 +20,8 @@ This repository contains a design and learning plan. There is no provisioned env
 
 Create a costed plan for a small Linux guest with private access. A reviewer should be able to identify who can reach it, what it costs while idle and how to verify removal before anyone approves deployment.
 
+## Reading Order
+
+[Architecture](./01_ARCHITECTURE.md) · [Recommended stack](./02_TECH_STACK.md) · [Roadmap](./03_ROADMAP.md)
+
 Return to the [Project Hub](../PROJECT.md).

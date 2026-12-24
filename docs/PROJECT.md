@@ -8,6 +8,8 @@ Build disposable cloud environments, measure their cost and prove they can be re
 
 Start with the [project overview](./project/00_CLOUD_LAB.md) for scope, ownership, and reading order.
 
+[Architecture](./project/01_ARCHITECTURE.md) · [Recommended stack](./project/02_TECH_STACK.md) · [Roadmap](./project/03_ROADMAP.md)
+
 ---
 
 ## Hubs
